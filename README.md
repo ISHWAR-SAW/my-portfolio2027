@@ -1,52 +1,12 @@
-# my-portfolio2027
-My personal portfolio website showcasing my skills, projects, experience, and journey as a Full Stack Developer.
-👨‍💻 Ishwar Kumar Saw – Personal Portfolio
+# Ishwar Portfolio + Admin
 
-Welcome to my personal portfolio repository! This website showcases my skills, projects, and journey as an aspiring Full Stack Developer.
+React/Vite frontend and Express/MongoDB backend. Admin URL: `/admin`.
 
-🌐 Live Portfolio
+## Setup
+1. Install Node.js 20+ and have a MongoDB database.
+2. Copy `server/.env.example` to `server/.env`; set database URL, long random session secret, admin email and unique password.
+3. In `server`: `npm install`, `npm run seed-admin`, `npm run dev`.
+4. In `client`: `npm install`, `npm run dev`.
+5. Open the Vite URL and visit `/admin`.
 
-"Visit My Portfolio" (https://ishwarsaw2009-design.github)
-
-👨‍💻 About Me
-
-Hi, I'm Ishwar Kumar Saw, a Diploma Computer Science student and aspiring Full Stack Developer from Ranchi, Jharkhand, India.
-
-I am passionate about web development, building modern websites, and exploring new technologies. I enjoy learning, experimenting, and turning ideas into real-world projects.
-
-🛠️ Skills & Technologies
-
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design
-- Git & GitHub
-- React.js (Learning)
-- Node.js & MongoDB (Learning)
-
-🚀 Featured Projects
-
-- Personal Portfolio Website
-- Calculator Web Application
-- Food Delivery Website
-- ExpenseGuard AI
-
-🎯 Current Goals
-
-- Improve my Full Stack Development skills.
-- Build real-world web applications.
-- Learn modern development technologies.
-- Work on innovative projects.
-- Explore internship and career opportunities.
-
-📫 Connect With Me
-
-- GitHub: "Ishwar Saw" (https://github.com/ishwarsaw2009-design)
-- Portfolio: "Visit Website" (https://ishwarsaw2009-design.github.io/my-portfolio/)
-- LinkedIn: "Add Your LinkedIn Profile URL" (YOUR_LINKEDIN_URL)
-
----
-
-⭐ If you like my work, feel free to explore my repositories!
-
-Made with ❤️ by Ishwar Kumar Saw
+The admin password is bcrypt-hashed. Sessions are stored in MongoDB and use HttpOnly cookies. Keep `.env` private. For production use HTTPS, set `NODE_ENV=production`, `COOKIE_SECURE=true`, and set `CLIENT_ORIGIN` to the exact website origin. This is a starter project; add MFA and a dedicated CSRF-token flow before high-impact use.
