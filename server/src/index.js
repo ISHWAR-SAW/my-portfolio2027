@@ -426,4 +426,7 @@ app.use((err, req, res, next) => {
 });
 
 await mongoose.connect(process.env.MONGODB_URI);
+app.get('/', (req, res) => {
+  res.send('API is running');
+});
 app.listen(Number(process.env.PORT || 4000), () => console.log('API ready'));
