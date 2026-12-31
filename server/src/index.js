@@ -430,5 +430,5 @@ app.use(express.static(path .join(path.resolve(), 'client/dist');
 app.get('/', (req, res) => {
   res.send('API is running');
 });
-app.get('*', (req, res) => { res.sendF ile(path.join(path.resolve(), 'client/dist/index.html')); });
+app.get('*', (req, res) => { res.sendFile(path.join(path.resolve(), 'client/dist/index.html')); });
 app.listen(Number(process.env.PORT || 4000), () => console.log('API ready'));
