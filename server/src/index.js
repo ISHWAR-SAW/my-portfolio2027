@@ -1,3 +1,4 @@
+import path from 'path';
 import 'dotenv/config';
 import express from 'express';
 import mongoose from 'mongoose';
@@ -426,7 +427,7 @@ app.use((err, req, res, next) => {
 });
 
 await mongoose.connect(process.env.MONGODB_URI);
-app.use(express.static)(path .join(path.resolve(), 'client/dist'));
+app.use(express.static(path.join(path.resolve(), 'client/dist')));
 app.get('/', (req, res) => {
   res.send('API is running');
 });
